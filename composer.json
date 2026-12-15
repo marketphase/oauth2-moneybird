@@ -4,7 +4,7 @@
     "license": "MIT",
     "keywords": ["oauth", "oauth2", "client", "moneybird", "bookkeeping"],
     "require": {
-        "php": "^7.1 || >=8.0 <8.6",
+        "php": "^7.1 || >=8.0 <8.7",
         "league/oauth2-client": "^2.0"
     },
     "require-dev": {
